@@ -1,8 +1,6 @@
-# 🎮 Roblox ID Copier
+# 🎮 Roblox ID Copier Extension
 
-**Удобное расширение для Google Chrome, позволяющее быстро копировать данные профилей Roblox.**
-
-A convenient Google Chrome extension for quickly copying Roblox profile information.
+**Удобное расширение для Chromium-браузеров, позволяющее быстро копировать данные профилей Roblox.**
 
 ---
 
@@ -30,6 +28,10 @@ A convenient Google Chrome extension for quickly copying Roblox profile informat
 5. Готово! Информация скопирована в буфер обмена.
 
 ---
+
+# 🎮 Roblox ID Copier Extension
+
+**A convenient extension for Chromium-based browsers that lets you quickly copy Roblox profile information.**
 
 ## 🇬🇧 English
 
@@ -69,4 +71,4 @@ A convenient Google Chrome extension for quickly copying Roblox profile informat
 
 **Made with ❤️ for Roblox players.**
 
-*Created by Flett1 with ChatGpt*
+*Created by Flett1 with ChatGPT*
