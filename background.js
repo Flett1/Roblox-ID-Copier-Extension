@@ -58,16 +58,16 @@ function rebuildMenus() {
       };
 
       if (settings.copyId) {
-        await createMenu({ ...common, id: MENU_ID, title: "Roblox: Copy ID" });
+        await createMenu({ ...common, id: MENU_ID, title: "Copy ID" });
       }
       if (settings.copyUsername) {
         await createMenu({
-          ...common, id: MENU_USERNAME, title: "Roblox: Copy Username"
+          ...common, id: MENU_USERNAME, title: "Copy Username"
         });
       }
       if (settings.copyDisplayName) {
         await createMenu({
-          ...common, id: MENU_DISPLAY, title: "Roblox: Copy Display Name"
+          ...common, id: MENU_DISPLAY, title: "Copy Display Name"
         });
       }
     });
