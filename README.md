@@ -56,19 +56,6 @@
 4. Select the desired copy option.
 5. Done! The information is copied to your clipboard.
 
----
-
-## 📥 Installation
-
-1. Download the latest version from **Releases**.
-2. Extract the ZIP archive.
-3. Open `chrome://extensions`.
-4. Enable **Developer Mode**.
-5. Click **Load unpacked**.
-6. Select the extension folder.
-
----
-
 **Made with ❤️ for Roblox players.**
 
 *Created by Flett1 with ChatGPT*
