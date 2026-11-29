@@ -1,8 +1,6 @@
-# Roblox-ID-Copier-Extension
-Quickly copy Roblox User IDs and usernames.
-# Roblox ID Copier 🎮
+# Roblox-ID-Copier-Extension 🎮
 
-A simple Chrome extension for quickly copying Roblox profile information.
+Quickly copy Roblox User IDs and usernames.
 
 ## Features
 - **Copy ID** — Copy a Roblox user's ID.
