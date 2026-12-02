@@ -4,7 +4,7 @@
 
 ---
 
-## ru Русский
+## Русский
 
 ### ✨ Возможности
 
@@ -33,7 +33,7 @@
 
 **A convenient extension for Chromium-based browsers that lets you quickly copy Roblox profile information.**
 
-## en English
+## English
 
 ### ✨ Features
 
