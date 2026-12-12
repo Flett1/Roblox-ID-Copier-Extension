@@ -9,6 +9,8 @@
 ### ✨ Возможности
 
 - 🆔 **Copy ID** — копирование ID пользователя.
+- 🆔 **Copy Game ID** — копирование ID игры.
+- 🆔 **Copy Universe ID** — копирование Universe ID игры.
 - 👤 **Copy Username** — копирование ника Roblox.
 - 🎭 **Copy Display Name** — копирование отображаемого имени.
 
@@ -38,6 +40,8 @@
 ### ✨ Features
 
 - 🆔 **Copy ID** — Copy a Roblox user's ID.
+- 🆔 **Copy Game ID**
+- 🆔 **Copy Universe ID**
 - 👤 **Copy Username** — Copy a Roblox username.
 - 🎭 **Copy Display Name** — Copy a Roblox display name.
 
