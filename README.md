@@ -2,7 +2,6 @@
 
 **A lightweight Chromium extension for quickly copying Roblox user IDs, game Place IDs, Universe IDs, and profile information.**
 
----
 
 ## 🇷🇺 Русский
 
@@ -56,8 +55,6 @@
 6. Выбери папку `roblox_id_copier`.
 
 Поддерживаются Chromium-браузеры.
-
----
 
 ## en English
 
