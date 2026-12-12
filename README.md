@@ -59,7 +59,7 @@
 
 ---
 
-## 🇬🇧 English
+## en English
 
 ### ✨ Features
 
