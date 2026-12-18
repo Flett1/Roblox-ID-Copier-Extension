@@ -1,20 +1,34 @@
 {
   "manifest_version": 3,
   "name": "Roblox ID Copier",
-  "version": "1.0.4",
-  "description": "Copy Roblox user IDs and names from profile links and profile pages.",
+  "version": "1.0.7",
+  "description": "Copy Roblox user, game, and catalog item IDs from Roblox pages.",
   "permissions": [
     "contextMenus",
     "storage",
-    "scripting"
+    "scripting",
+    "clipboardWrite"
   ],
   "host_permissions": [
     "https://www.roblox.com/*",
-    "https://users.roblox.com/*"
+    "https://users.roblox.com/*",
+    "https://games.roblox.com/*"
   ],
   "background": {
     "service_worker": "background.js"
   },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.roblox.com/*",
+        "https://web.roblox.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
   "action": {
     "default_title": "Roblox ID Copier",
     "default_popup": "popup.html",
