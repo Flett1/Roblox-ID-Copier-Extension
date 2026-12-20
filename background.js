@@ -6,7 +6,7 @@ const defaults = {
   copyId: true,
   copyUsername: false,
   copyDisplayName: false,
-  copyUniverseId: true
+  copyUniverseId: false
 };
 let rebuildQueue = Promise.resolve();
 
