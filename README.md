@@ -19,6 +19,7 @@
 - Есть возможность включить **Copy Username**, **Copy Display Name**, and **Universe ID**.
 - Автоматическое сохранение настроек.
 - Удобное контекстное меню браузера.
+- На картинках в предметов есть кнопка скопировать ID.
 
 ### 📦 Установка
 
@@ -45,6 +46,7 @@
 - Option to enable **Copy Username**, **Copy Display Name**, and **Universe ID**.
 - Automatic settings saving.
 - Convenient browser context menu.
+- Copy ID button on item thumbnails.
 
 ### 📦 Installation
 1. Download the extension archive.
